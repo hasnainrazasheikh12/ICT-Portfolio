@@ -1,0 +1,5 @@
+My name is Muhammad Hasnain Raza.
+I am a BS Computer Science student at Muhammad Ali Jinnah University.
+I am in Semester 1 and learning ICT and C++ programming.
+I am interested in programming, technology and building projects.
+I created this portfolio for my ICT assignment.
